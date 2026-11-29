@@ -23,3 +23,19 @@ Fuzzy 的答案 F1 为 **54.42%**，再检索率为 **23.0%**。相对 Never 提
 P2 的关系抽取结构通过率为 **48/50（96%）**，人工复核的关系忠实率为 **26/56（46.43%）**，低于 90% 的阶段门槛；P3 因此采用原查询与整题 NLI 路线。P4 的完整 Sugeno 与线性收益回归在四档补查预算下选中同一批题。P5 在 300 道封存题、30 段、20% 补查预算下完成正式比较：完整 Sugeno 的答案 F1 为 **44.64%**，固定 Fuzzy 为 **43.64%**，线性收益回归为 **44.64%**；Sugeno 相对固定 Fuzzy 为 **+1.00 个百分点**，95% 配对区间 [−1.33, +3.33]。60 题引用充分性盲审尚未回收。 [P2 核验](exp/v3/p2/REPORT.md) · [P4 验证报告](exp/v3/p4/validation_report.md) · [P5 正式报告](exp/v3/p5/REPORT.md)
 
 [实验方案](exp/v3/protocol/README.md) · [阶段参数](exp/v3/PARAMETERS.md) · [V3.1 日志](exp/EXPERIMENT_LOG.md) · [V3.1 完整材料 ZIP](sources/NLP_Experiment_Materials_V3_1_Public.zip)
+
+## 实验流程图
+
+三张图按页序展示完整实验流程、七组对照实验架构和实验验证逻辑。README 直接嵌入 PNG；三页 A4 原件可另下载 [experimental-flowcharts.pdf](docs/figures/experimental-flowcharts.pdf)。
+
+![完整实验流程](docs/figures/01-experimental-workflow.png)
+
+*完整实验流程（Experimental Workflow）*
+
+![七组对照实验架构](docs/figures/02-comparative-strategies.png)
+
+*七组对照实验架构（Shared A/B/C cache and comparative strategies）*
+
+![实验验证逻辑](docs/figures/03-research-questions-evidence.png)
+
+*实验验证逻辑（Research Questions and Evidence）*
