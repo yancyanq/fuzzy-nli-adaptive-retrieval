@@ -39,3 +39,19 @@ P2 的关系抽取结构通过率为 **48/50（96%）**，人工复核的关系�
 ![实验验证逻辑](docs/figures/03-research-questions-evidence.png)
 
 *实验验证逻辑（Research Questions and Evidence）*
+
+## 课程论文用图
+
+课程论文用的三张图：已评估的 V2 流程（Fig. 1）、配对答案 F1 区间，以及质量–成本。README 嵌入 PNG；同名 PDF 原件放在同一目录。
+
+![Evaluated V2 pipeline](docs/figures/paper/system.png)
+
+*Fig. 1. Evaluated V2 pipeline（[system.pdf](docs/figures/paper/system.pdf)）*
+
+![Paired answer-F1 intervals](docs/figures/paper/paired_ci.png)
+
+*Paired answer-F1 intervals（[paired_ci.pdf](docs/figures/paper/paired_ci.pdf)）*
+
+![Quality–cost](docs/figures/paper/quality_cost.png)
+
+*Quality–cost（[quality_cost.pdf](docs/figures/paper/quality_cost.pdf)）*
